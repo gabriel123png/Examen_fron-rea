@@ -3,7 +3,7 @@ import { NavLink, Outlet } from 'react-router-dom';
 
 import { useCarritoStore } from '../store/useCarritoStore.js';
 
-function sectionCompraas() {
+function sectionConpraas() {
   // Cantidad de productos DIFERENTES en el carrito
   const distintos = useCarritoStore((state) => state.productos.length);
 
@@ -31,4 +31,4 @@ function sectionCompraas() {
   );
 }
 
-export default sectionCompraas;
+export default sectionConpraas;
