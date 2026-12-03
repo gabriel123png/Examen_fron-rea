@@ -19,15 +19,17 @@ function Header() {
 
   useEffect(() => {
     document.title =
-      totalUnidades > 0 ? `(${totalUnidades}) MercaCauca` : 'MercaCauca';
+      totalUnidades > 0 ? `(${totalUnidades}) FRUITS valle` : 'FRUITS valle';
   }, [totalUnidades]);
 
   return (
     <header className="header">
       <div className="header__marca">
-        <img src={vite} alt="vite de MercaCauca" className="header__vite" />
+        <img src={vite} alt="vite de FRUITS valle" className="header__vite" />
         <div>
-          <h1 className="header__titulo">MercaCauca</h1>
+          <h1 className="header__titulo">FRUITS valle</h1>
+          <br />
+          <br />
           <p className="header__lema">Tu mercado en línea mas confiable del pais</p>
           <p>ven y adquiere tus productos</p>
         </div>
