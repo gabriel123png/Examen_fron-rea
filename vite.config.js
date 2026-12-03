@@ -4,5 +4,5 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
 plugins: [react()],
-base: '/frutivalle/', // nombre del repositorio entre barras
+base: '/Examen_fron-rea/', // nombre del repositorio entre barras
 });
