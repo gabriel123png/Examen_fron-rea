@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
 import axios from 'axios';
 
-import apiDummy from '../services/apiDummy.js';
-import useCarritoStore from '../store/useCarritoStore.js';
+import { apiDummy } from '../services/apiDummy.js';
+import { useCarritoStore } from '../store/useCarritoStore.js';
 
 // Categorías disponibles en DummyJSON (incluye groceries exigida en RF-09)
 const CATEGORIAS = [
@@ -14,7 +14,7 @@ const CATEGORIAS = [
   { valor: 'home-decoration', texto: 'Hogar' },
 ];
 
-function productosaxios() {
+function Productosaxios() {
   // ---------- ESTADOS LOCALES ----------
   const [productos, setProductos] = useState([]);
   const [cargando, setCargando] = useState(true);
@@ -131,4 +131,4 @@ function productosaxios() {
   );
 }
 
-export default productosaxios;
+export default Productosaxios;

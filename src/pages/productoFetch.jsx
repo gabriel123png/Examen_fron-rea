@@ -1,11 +1,11 @@
 import { useState, useEffect } from 'react';
 
 import { useCarritoStore } from '../store/useCarritoStore.js';
-import { formatearPrecio } from '../utils/formato.js';
+import { formatearPrecio } from '../utils/Formato.js';
 
 const URL_FAKESTORE = 'https://fakestoreapi.com/products';
 
-function productosFetch() {
+function ProductosFetch() {
   // ---------- ESTADOS LOCALES ----------
   const [productos, setProductos] = useState([]); // datos de la API
   const [cargando, setCargando] = useState(true); // ¿está cargando?
@@ -136,5 +136,5 @@ function productosFetch() {
   );
 }
 
-export default productosFetch;
+export default ProductosFetch;
 

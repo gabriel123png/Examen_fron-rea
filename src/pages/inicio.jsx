@@ -2,12 +2,12 @@ import { useNavigate } from 'react-router-dom';
 
 import heroImg from '../assets/hero.png';
 
-function inicio() {
+function Inicio() {
   const navigate = useNavigate();
 
   return (
     <div className="inicio">
-      <h2 className="inicio__titulo">Bienvenido a MercaCauca</h2>
+      <h2 className="inicio__titulo">Bienvenido a FRUITS valle</h2>
       <p className="inicio__texto">
         Explora los productos de nuestro mercado de barrio en Popayán, arma tu
         canasta con servicios externos y revisa el total antes de confirmar.
@@ -46,4 +46,4 @@ function inicio() {
   );
 }
 
-export default inicio;
+export default Inicio;

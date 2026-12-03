@@ -1,6 +1,7 @@
 import { useNavigate } from 'react-router-dom';
 
 import { useCarritoStore } from '../store/useCarritoStore.js';
+import { formatearPrecio } from '../utils/Formato.js';
 
 
 function Carrito() {

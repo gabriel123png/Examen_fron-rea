@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 
 import { useCarritoStore } from '../store/useCarritoStore.js';
-
+import { formatearPrecio } from '../utils/Formato.js';
 
 const COSTO_ENVIO = 5; // USD fijos de envío (valor de ejemplo)
 

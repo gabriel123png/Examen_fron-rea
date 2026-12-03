@@ -5,6 +5,7 @@ import { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 
 import vite from '../assets/vite.svg';
+import { useCarritoStore } from '../store/useCarritoStore.js';
 
 
 function Header() {
